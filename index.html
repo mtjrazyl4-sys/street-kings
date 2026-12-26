@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>ملك الشوارع - Street Kings</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud">
+  <div id="speed">0 كم/س</div>
+  <div id="roomInfo"></div>
+</div>
+
+<!-- أزرار اللمس -->
+<div id="touch">
+  <div id="steerLeft" class="btn">◀</div>
+  <div id="steerRight" class="btn">▶</div>
+  <div id="brake" class="btn">فرامل</div>
+  <div id="gas" class="btn">بنزين</div>
+  <div id="handbrake" class="btn small">فرامل يد</div>
+</div>
+
+<!-- شاشة البداية -->
+<div id="menu">
+  <h1>ملك الشوارع</h1>
+  <button id="btnCreate">إنشاء غرفة</button>
+  <input id="roomCode" placeholder="رمز الغرفة">
+  <button id="btnJoin">انضمام</button>
+  <div id="status">جاهز</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
